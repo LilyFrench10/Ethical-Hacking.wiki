@@ -24,3 +24,9 @@ nmap one liner: scans ips in a range and exports them to a text file
 nmap -sn -n 10.0.5.2-50 | awk '/Nmap scan report for/{print $NF}' > sweep3.txt
 
 #the awk find the line in the quotes and prints $NF, which is the last part of that found line, to the text file. an example line it reads from nmap is "Nmap scan report for 10.0.5.2" so the last part of the line is the ip 10.0.5.2 during a successful request.
+
+
+xfreerdp3 /u:your_user /p:your_pass /v:ipaddressexample
+
+
+
