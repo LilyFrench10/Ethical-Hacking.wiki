@@ -53,6 +53,11 @@ fclose($sock);
 
 
 
+#
+#
+#
+#
+#
 
 if windows powershell run  (this only works if windows defender is off, whch can be done in windows security, virus and threat, manage, real time protection)
 
